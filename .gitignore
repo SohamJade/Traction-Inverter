@@ -1,0 +1,8 @@
+# KiCad local history
+**/.history/
+
+# KiCad local project settings
+*.kicad_prl
+
+# KiCad backup files
+*-backups/
